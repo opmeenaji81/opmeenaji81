@@ -73,14 +73,13 @@ I'm a B.Tech Computer Science (Data Science) student at **RGPV, Bhopal** (2027) 
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Sales Forecasting Dashboard](https://github.com/opmeenaji81?tab=repositories)** | Forecasts retail sales from 9,800 orders (2015–2018). SARIMA had the lowest RMSE (19,950) and XGBoost the lowest MAPE (17.0%) on a 3-month holdout. Includes Isolation Forest + K-Means anomaly/segment analysis. | Python, Prophet, XGBoost, Streamlit |
-| **[Deriva – AI DSA Tutor](https://github.com/opmeenaji81?tab=repositories)** | LLM tutor that teaches Data Structures & Algorithms through Socratic questioning and progressive hints instead of handing out answers. | React, FastAPI, Gemini API |
-| **[Boston House Price Prediction](https://github.com/opmeenaji81?tab=repositories)** | End-to-end regression pipeline comparing 14 algorithms with 5-fold CV. Tuned Gradient Boosting reached **R² 0.92** vs 0.73 for Linear Regression. | Scikit-learn, Streamlit |
+| **[Sales Forecasting Dashboard](https://github.com/opmeenaji81/SalesForecasting_OmprakashMeena)** | Forecasts retail sales from 9,800 orders (2015–2018). SARIMA had the lowest RMSE (19,950) and XGBoost the lowest MAPE (17.0%) on a 3-month holdout. Includes Isolation Forest + K-Means anomaly/segment analysis. | Python, Prophet, XGBoost, Streamlit |
+| **[Deriva – AI DSA Tutor](https://github.com/opmeenaji81/AI_DSA_Tutor)** | LLM tutor that teaches Data Structures & Algorithms through Socratic questioning and progressive hints instead of handing out answers. | React, FastAPI, Gemini API |
+| **[Boston House Price Prediction](https://github.com/opmeenaji81/Boston_Project)** | End-to-end regression pipeline comparing 14 algorithms with 5-fold CV. Tuned Gradient Boosting reached **R² 0.92** vs 0.73 for Linear Regression. | Scikit-learn, Streamlit |
 | **Apple Stock Market Dashboard** | Power BI dashboard with a live stock API, daily refresh, KPI cards and reusable DAX measures. | Power BI, DAX |
-| **Rental Lease & Contract Clause Auditor** *(in progress)* | Hybrid RAG (BM25 + dense retrieval) that flags lock-in, notice, termination and deposit clauses in contracts from the CUAD dataset, evaluated with precision/recall. | LangChain, Ollama, Langfuse |
-| **E-Commerce Return & Refund Agent** *(in progress)* | LangGraph policy-routing agent using MCP tools over SQLite to auto-approve or escalate return cases, evaluated on seeded edge cases. | LangGraph, FastMCP, Langfuse |
+| **Rental Lease & Contract Clause Auditor** | Hybrid RAG (BM25 + dense retrieval) that flags lock-in, notice, termination and deposit clauses in contracts from the CUAD dataset, evaluated with precision/recall. | LangChain, Ollama, Langfuse |
+| **E-Commerce Return & Refund Agent** | LangGraph policy-routing agent using MCP tools over SQLite to auto-approve or escalate return cases, evaluated on seeded edge cases. | LangGraph, FastMCP, Langfuse |
 
-> 🔗 Replace each project link above with the direct repo URL (see the guide).
 
 ---
 
